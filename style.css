@@ -16,6 +16,10 @@ header{position:sticky;top:0;z-index:20;background:#f7f8f2f5;border-bottom:1px s
 
 /* FreeCAD project: conceptual CAD illustration and expert authoring scope. */
 .project-card.cad{grid-column:span 6;display:grid;grid-template-columns:1fr 1fr}.cad .project-art{height:100%;min-height:320px;background:#e7ecdf}.cad .project-content{min-width:0}.cad .project-art>svg{margin:auto -20px;width:calc(100% + 40px);max-width:none}.cad-art-footer{display:flex;justify-content:space-between;gap:15px;font:8px monospace;color:#526b5b}.cad-scope{padding-left:16px;font-size:11px;line-height:1.85;color:var(--muted);margin:14px 0 0}.cad-scope li+li{margin-top:8px}
-@media(max-width:1000px){.project-card.cad{grid-column:span 3;display:flex}.cad .project-art{height:216px;min-height:216px}.cad .project-art>svg{flex:1;min-height:0}.cad-art-footer{font-size:7px;flex-wrap:wrap}}
+@media(max-width:1000px){.project-card.cad{grid-column:span 6;display:flex}.cad .project-art{height:216px;min-height:216px}.cad .project-art>svg{flex:1;min-height:0}.cad-art-footer{font-size:7px;flex-wrap:wrap}}
 @media(max-width:640px){.project-card.cad{grid-column:auto}.cad .project-art{height:225px;min-height:225px}.cad-art-footer{font-size:8px}}
 @media print{.project-card.cad{display:block}}
+
+/* Eight-card layout: rows of 2, 3, 2, then the full-width CAD card. */
+@media(min-width:1001px){.project-card.language{grid-column:span 3}}
+@media(min-width:641px) and (max-width:1000px){.project-card:nth-child(7){grid-column:span 6}}

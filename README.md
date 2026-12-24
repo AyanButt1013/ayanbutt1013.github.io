@@ -1,6 +1,6 @@
 # Ayan Butt — updated GitHub Pages portfolio
 
-Updated from the supplied ML/AI résumé. Includes Urdu **ایان**, a new responsive design, FlyRank experience and case study, six featured projects, education, skills, corrected LinkedIn link, and a downloadable résumé.
+Updated from the December 2026 CV. Includes Urdu **ایان**, a new responsive design, FlyRank experience and case study, eight featured projects, education, skills, corrected LinkedIn link, and a downloadable résumé.
 
 ## Publish
 1. Extract this ZIP.
@@ -21,4 +21,4 @@ All presentation assets are served locally. No analytics or tracking. Fonts are 
 Content and links remain available without JavaScript. Project filters and the mobile menu enhance the static HTML when JavaScript is enabled. Desktop/mobile preview checks were not completed before packaging.
 
 ## Visual revision
-The portrait retains its original colors. The Urdu lockup has no explanatory caption or decorative dot. Forest green is the single accent palette. The website and bundled résumé use CESAT. The FreeCAD AI Training + Expert Review project includes a dedicated CAD filter, assembly illustration, and expandable scope of work.
+The portrait retains its original colors. The Urdu lockup has no explanatory caption or decorative dot. Forest green is the single accent palette. The liquid hydrogen and UAV drawings are conceptual illustrations. The FreeCAD project is described as a question-and-answer dataset for AI training.
