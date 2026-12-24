@@ -23,3 +23,9 @@ header{position:sticky;top:0;z-index:20;background:#f7f8f2f5;border-bottom:1px s
 /* Eight-card layout: rows of 2, 3, 2, then the full-width CAD card. */
 @media(min-width:1001px){.project-card.language{grid-column:span 3}}
 @media(min-width:641px) and (max-width:1000px){.project-card:nth-child(7){grid-column:span 6}}
+
+/* Keep each card independent: opening one must not move its neighbours. */
+details{margin-top:0}
+.projects-grid:has(details[open]){align-items:start}
+/* Filtered view: two even columns, with an odd last card filling its row. */
+@media(min-width:641px){.projects-grid.filtered .project-card{grid-column:span 3}.projects-grid.filtered .project-card .project-art{height:260px}.projects-grid.filtered .project-card.fill-row{grid-column:span 6}}

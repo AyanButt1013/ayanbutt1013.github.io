@@ -9,6 +9,6 @@
  document.addEventListener('focusin',e=>{if(!e.target.closest('nav'))close();});
  window.matchMedia('(max-width:640px)').addEventListener('change',close);
  const filters=document.querySelector('.filters'),cards=[...document.querySelectorAll('[data-category]')];filters.hidden=false;
- filters.addEventListener('click',e=>{const button=e.target.closest('[data-filter]');if(!button)return;filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;cards.forEach(card=>{card.hidden=button.dataset.filter!=='all'&&card.dataset.category!==button.dataset.filter;if(!card.hidden)count++;});document.querySelector('#filter-status').textContent=`${count} ${count===1?'project':'projects'} shown.`;});
+ filters.addEventListener('click',e=>{const button=e.target.closest('[data-filter]');if(!button)return;filters.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));let count=0;cards.forEach(card=>{card.hidden=button.dataset.filter!=='all'&&!card.dataset.category.split(' ').includes(button.dataset.filter);if(!card.hidden)count++;});const all=button.dataset.filter==='all',shown=cards.filter(c=>!c.hidden);document.querySelector('.projects-grid').classList.toggle('filtered',!all);cards.forEach(c=>c.classList.remove('fill-row'));if(!all&&shown.length%2)shown[shown.length-1].classList.add('fill-row');document.querySelector('#filter-status').textContent=`${count} ${count===1?'project':'projects'} shown.`;});
  document.querySelector('#year').textContent=new Date().getFullYear();
 })();
