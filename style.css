@@ -20,9 +20,8 @@ header{position:sticky;top:0;z-index:20;background:#f7f8f2f5;border-bottom:1px s
 @media(max-width:640px){.project-card.cad{grid-column:auto}.cad .project-art{height:225px;min-height:225px}.cad-art-footer{font-size:8px}}
 @media print{.project-card.cad{display:block}}
 
-/* Eight-card layout: rows of 2, 3, 2, then the full-width CAD card. */
-@media(min-width:1001px){.project-card.language{grid-column:span 3}}
-@media(min-width:641px) and (max-width:1000px){.project-card:nth-child(7){grid-column:span 6}}
+/* Nine-card layout: four rows of 2, then the full-width CAD card. */
+@media(min-width:1001px){.project-card:not(.cad){grid-column:span 3}}
 
 /* Keep each card independent: opening one must not move its neighbours. */
 details{margin-top:0}

@@ -1,6 +1,6 @@
 # Ayan Butt — updated GitHub Pages portfolio
 
-Updated from the December 2026 CV. Includes Urdu **ایان**, a new responsive design, FlyRank experience and case study, eight featured projects, education, skills, corrected LinkedIn link, and a downloadable résumé.
+Updated from the December 2026 CV. Includes Urdu **ایان**, a new responsive design, FlyRank experience and case study, nine featured projects, education, skills, corrected LinkedIn link, and a downloadable résumé.
 
 ## Publish
 1. Extract this ZIP.
